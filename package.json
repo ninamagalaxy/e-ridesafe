@@ -1,0 +1,8 @@
+{
+  "name": "e-ridesafe",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node server/web-server.js"
+  }
+}

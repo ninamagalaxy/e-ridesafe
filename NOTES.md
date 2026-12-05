@@ -10,6 +10,16 @@ OpenAI model: gpt-5.6-luna
 - The key stays on the Node server in `server/web-server.js`; the page never receives it.
 - Saves on this computer only for now.
 
+## Put it online with Vercel
+
+- The page is served from the project root by Vercel.
+- `api/ask.js` is the Vercel server function for the AI request. It uses the same shared server code as local development.
+- In Vercel project settings, add these **server-only** Environment Variables for Production (and Preview, if needed): `KEYGEN_URL` and `KEYGEN_TOKEN`.
+- No OpenAI key is configured in Vercel. The server calls `getKey()` to obtain it at request time, and the browser never receives it.
+- Keep `.env` local and ignored by Git. Do not add either secret to source files or commit them.
+- No database or other Vercel setting is needed. Browser localStorage remains the storage for now.
+- Deploy from the connected GitHub repository or run `vercel` in the project folder, then open the deployment URL.
+
 ## Run
 
 One command from the project folder:
