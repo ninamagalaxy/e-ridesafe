@@ -6,6 +6,7 @@ OpenAI model: gpt-5.6-luna
 
 - Browser app built with plain HTML, CSS, and JavaScript.
 - MVP screens: timely demo alerts, sample hotspot map, rules, traffic updates, emergency help, and protected Ask AI.
+- Local rules now include a California state e-bike baseline with official DMV links and a city/county verification warning.
 - Sample data saves in browser localStorage through `storage.js` only.
 - The key stays on the Node server in `server/web-server.js`; the page never receives it.
 - Saves on this computer only for now.
